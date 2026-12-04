@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "name": "Live Markdown Preview",
+  "name": "Live Markdown Input",
   "identifier": "live_markdown_preview",
-  "author": "Custom",
-  "description": "Renders a live Markdown preview strip above the chat input bar as you type.",
+  "author": "decayintime",
+  "description": "Renders live Markdown formatting directly inside the chat input box as you type.",
   "permissions": [],
   "entry_frontend": "dist/frontend.js",
   "minimum_lumiverse_version": "1.1.0"
